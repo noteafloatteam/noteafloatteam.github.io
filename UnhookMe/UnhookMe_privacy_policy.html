@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Privacy Policy for [APP NAME].">
+  <title>Privacy Policy – [APP NAME]</title>
+  <style>
+    :root {
+      color-scheme: light;
+      --text: #202124;
+      --muted: #5f6368;
+      --line: #e5e7eb;
+      --link: #1769aa;
+      --background: #ffffff;
+      --soft: #f7f8fa;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      background: var(--background);
+      color: var(--text);
+      font: 16px/1.7 system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    }
+    main {
+      width: min(820px, calc(100% - 36px));
+      margin: 48px auto 72px;
+    }
+    h1 { font-size: clamp(2rem, 5vw, 2.6rem); line-height: 1.2; margin: 0 0 8px; }
+    .updated { color: var(--muted); margin: 0 0 32px; }
+    h2 { font-size: 1.25rem; line-height: 1.35; margin: 34px 0 10px; }
+    h3 { font-size: 1.05rem; margin: 22px 0 6px; }
+    p { margin: 10px 0; }
+    ul { padding-left: 1.35rem; }
+    li { margin: 7px 0; }
+    a { color: var(--link); overflow-wrap: anywhere; }
+    .intro {
+      background: var(--soft);
+      border: 1px solid var(--line);
+      border-radius: 12px;
+      padding: 18px 20px;
+    }
+    footer {
+      border-top: 1px solid var(--line);
+      color: var(--muted);
+      margin-top: 44px;
+      padding-top: 20px;
+      font-size: .94rem;
+    }
+    @media (max-width: 520px) {
+      main { margin-top: 30px; }
+      body { font-size: 15px; }
+    }
+  </style>
+</head>
+<body>
+<main>
+  <header>
+    <h1>Privacy Policy</h1>
+    <p class="updated">Last updated: [DATE]</p>
+  </header>
+
+  <section class="intro">
+    <p>This Privacy Policy explains how [APP NAME], developed by [DEVELOPER NAME] (“we”, “us” or “our”), handles information when you use the app.</p>
+    <p>The app processes installed-app information, screen-time and app-usage information, and your blocking preferences locally on your device to provide its features. We do not send this information to our own servers or to Firebase.</p>
+  </section>
+
+  <h2>1. Information We Handle</h2>
+  <h3>1.1 Information processed on your device</h3>
+  <p>To provide app-blocking and screen-time features, the app may access information about apps installed on your device, app usage and activity, and the preferences you set within the app. This information is processed and stored locally on your device. It is not transmitted to our servers or to Firebase.</p>
+  <p>We do not ask you to create an account or provide information such as your name, email address, or phone number to use the app.</p>
+
+  <h3>1.2 Analytics and crash reports</h3>
+  <p>We use Firebase Analytics and Firebase Crashlytics, services provided by Google, to understand app performance, identify technical issues, and improve reliability. These services may automatically process technical information such as app interactions or events, device and app information, installation or device identifiers, and crash reports or diagnostic traces. The information processed can depend on the services' configuration and your device settings.</p>
+  <p>Firebase does not receive the locally stored installed-app inventory, device-wide app-usage records, or your app-blocking preferences described in section 1.1.</p>
+
+  <h2>2. Android Permissions and Access</h2>
+  <p>The app may request the following Android permissions or special access. They are used to provide the app's core features:</p>
+  <ul>
+    <li><strong>Usage Access (<code>PACKAGE_USAGE_STATS</code>):</strong> Allows the app to detect app-usage activity and identify when a blocked app is opened.</li>
+    <li><strong>Installed Application Visibility (<code>QUERY_ALL_PACKAGES</code>):</strong> Allows the app to identify installed apps so you can choose which apps to manage or block.</li>
+    <li><strong>Foreground Service (<code>FOREGROUND_SERVICE</code> and <code>FOREGROUND_SERVICE_SPECIAL_USE</code>):</strong> Supports the ongoing background operation needed for app-blocking functionality.</li>
+    <li><strong>Notifications (<code>POST_NOTIFICATIONS</code>):</strong> Allows the app to show notifications related to its foreground service and reminders.</li>
+    <li><strong>Ignore Battery Optimization Request (<code>REQUEST_IGNORE_BATTERY_OPTIMIZATIONS</code>):</strong> Allows the app to ask you to exempt it from battery optimization, which may help its blocking service operate reliably. You can choose whether to grant this access in Android settings.</li>
+  </ul>
+  <p>You can manage permissions and special access through your device settings. If you deny or revoke certain access, some app features may not work as intended.</p>
+
+  <h2>3. How We Use Information</h2>
+  <p>Information processed locally is used to provide screen-time and app-blocking features, apply your preferences, and display relevant information within the app. Information processed by Firebase Analytics and Crashlytics is used to understand app performance, diagnose crashes and technical problems, and improve app stability.</p>
+
+  <h2>4. Storage and Security</h2>
+  <p>Your app inventory, app-usage information, and blocking preferences are stored locally on your device. We do not operate a server that receives or stores this information.</p>
+  <p>Technical and diagnostic information collected through Firebase is handled by Google under its applicable terms and privacy practices. We use these services for analytics and crash reporting, but cannot guarantee the security of information processed by third-party service providers.</p>
+
+  <h2>5. Third-Party Services</h2>
+  <p>The app uses the following third-party services:</p>
+  <ul>
+    <li><strong>Firebase Analytics and Firebase Crashlytics:</strong> Provided by Google for app analytics and crash diagnostics. See <a href="https://firebase.google.com/support/privacy" target="_blank" rel="noopener noreferrer">Firebase's privacy and security information</a>.</li>
+    <li><strong>Google Play:</strong> The app is distributed as a paid app through Google Play. Purchases and payment details are handled by Google Play. We do not receive or store your full payment-card details. Google's handling of purchase information is subject to its <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Privacy Policy</a>.</li>
+  </ul>
+  <p>The app does not currently include an advertising SDK or use your information for third-party advertising.</p>
+
+  <h2>6. Data Retention</h2>
+  <p>Information stored locally remains on your device until you delete it, clear the app's data, or uninstall the app. Uninstalling the app generally removes its locally stored data, subject to Android's device and backup settings.</p>
+  <p>Information collected through Firebase is retained and handled according to the applicable Firebase service settings, Google's policies, and the retention practices configured for the app. Uninstalling the app does not necessarily delete information that has already been collected by Firebase.</p>
+
+  <h2>7. Payments</h2>
+  <p>The app is offered as a paid download through Google Play. Payment transactions are processed by Google Play. We do not directly collect or store your payment-card details. Please refer to Google's privacy information for details about how Google handles payment and transaction data.</p>
+
+  <h2>8. Children's Privacy</h2>
+  <p>The app is intended for a general audience and is not specifically directed at children. We do not ask users to provide information such as their name, email address, or phone number. The app may nevertheless process app-usage information locally on a device, and Firebase may process technical or diagnostic information as described above. Different laws define a child differently and may require parental or guardian consent or other protections when a child's personal data is processed. Where such requirements apply to our processing, they remain applicable.</p>
+
+  <h2>9. Children Under 13 (COPPA)</h2>
+  <p>The app is not directed to children under 13, and we do not knowingly collect personal information from children under 13. In the United States, the Children's Online Privacy Protection Act (COPPA) can also apply to a general-audience online service if it has actual knowledge that it is collecting personal information from a child under 13. If you believe a child under 13 has provided personal information to us, please contact us using the details below. Where COPPA applies, we will take the steps required by law.</p>
+
+  <h2>10. International Data Processing</h2>
+  <p>Because we use Google Firebase, certain technical or diagnostic information may be processed by Google in countries outside your own. Such processing is subject to Google's applicable terms and privacy practices, as well as applicable data protection laws.</p>
+
+  <h2>11. Regional Privacy Laws (GDPR and CCPA/CPRA)</h2>
+  <p>Depending on your location and the circumstances of our processing, privacy laws such as the European Union or United Kingdom General Data Protection Regulation (GDPR/UK GDPR) and the California Consumer Privacy Act, as amended by the California Privacy Rights Act (CCPA/CPRA), may apply. Where a law applies to us and to the relevant processing, we handle personal information and privacy requests as required by that law. The rights and requirements available to you depend on the law that applies; mentioning a law here does not mean that every law applies to every user or every type of information.</p>
+
+  <h2>12. Your Privacy Rights</h2>
+  <p>Depending on where you live and which privacy laws apply, you may have rights regarding personal information, such as the right to request access, correction, deletion, or to object to or restrict certain processing. The availability and scope of these rights depend on applicable law and the circumstances of the processing.</p>
+  <p>To submit a privacy-related request, contact us using the details below. Information stored locally on your device can generally be managed by changing the app's settings or clearing its data through Android settings.</p>
+
+  <h2>13. Changes to This Policy</h2>
+  <p>We may update this Privacy Policy from time to time. Any changes will be reflected on this page with an updated “Last updated” date. We encourage you to review this page periodically.</p>
+
+  <h2>14. Contact Us</h2>
+  <p>If you have questions or requests relating to this Privacy Policy, contact:</p>
+  <p><strong>[DEVELOPER NAME]</strong><br>
+     Email: <a href="mailto:[SUPPORT EMAIL]">[SUPPORT EMAIL]</a></p>
+
+  <footer>
+    <p>This policy applies to [APP NAME] for Android.</p>
+  </footer>
+</main>
+</body>
+</html>
